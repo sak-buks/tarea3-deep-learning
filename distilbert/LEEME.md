@@ -33,4 +33,4 @@ Versiones: torch 2.14.1+cu126, transformers 4.57.6.
 - Tiempo total: ~36 min (~45 s por época).
 - Mejor HPO: lr=3e-5, 6 épocas (F1_val = 0.7606).
 - F1 macro test por semilla: 0.8006, 0.7889, 0.7977, 0.7873, 0.7947 → **0.7938 ± 0.0051** (desv. poblacional; 0.0056 con ddof=1).
-- Salidas en `salidas/` (incluye también los archivos `_prueba` de la prueba corta).
+- Salidas en `salidas/`.
