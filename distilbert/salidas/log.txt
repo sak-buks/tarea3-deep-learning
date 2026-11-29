@@ -1,0 +1,66 @@
+[16:16:02] Inicio. modelo=prajjwal1/bert-tiny GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU prueba=True
+[16:16:09] HPO trial lr=0.0005 épocas=1
+[16:16:11]   lr=0.0005 seed=0 época 1/1 loss=2.9000 F1_val=0.1053
+[16:16:11] Mejor HPO: lr=0.0005 épocas=1 F1_val=0.1053
+[16:16:12]   lr=0.0005 seed=0 época 1/1 loss=2.9000 F1_val=0.1053
+[16:16:12] Semilla 0: F1_test=0.1104 T=0.313 VRAM=0.104832
+[16:16:12] FIN. F1 macro test = 0.1104 ± 0.0000 (1 semillas). Mándale a Ivan la carpeta 'salidas' en zip.
+[16:16:51] Inicio. modelo=distilbert-base-uncased GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU prueba=False
+[16:17:05] HPO trial lr=2e-05 épocas=4
+[16:17:57]   lr=2e-05 seed=0 época 1/4 loss=3.0054 F1_val=0.4904
+[16:18:40]   lr=2e-05 seed=0 época 2/4 loss=1.9865 F1_val=0.6455
+[16:19:23]   lr=2e-05 seed=0 época 3/4 loss=1.3526 F1_val=0.7185
+[16:20:07]   lr=2e-05 seed=0 época 4/4 loss=1.1026 F1_val=0.7460
+[16:20:07] HPO trial lr=3e-05 épocas=4
+[16:20:51]   lr=3e-05 seed=0 época 1/4 loss=2.8786 F1_val=0.5397
+[16:21:35]   lr=3e-05 seed=0 época 2/4 loss=1.5409 F1_val=0.7340
+[16:22:20]   lr=3e-05 seed=0 época 3/4 loss=0.9363 F1_val=0.7573
+[16:23:10]   lr=3e-05 seed=0 época 4/4 loss=0.7288 F1_val=0.7577
+[16:23:10] HPO trial lr=5e-05 épocas=3
+[16:23:57]   lr=5e-05 seed=0 época 1/3 loss=2.5725 F1_val=0.6192
+[16:24:43]   lr=5e-05 seed=0 época 2/3 loss=1.0986 F1_val=0.7517
+[16:25:29]   lr=5e-05 seed=0 época 3/3 loss=0.6961 F1_val=0.7537
+[16:25:29] HPO trial lr=3e-05 épocas=6
+[16:26:15]   lr=3e-05 seed=0 época 1/6 loss=2.9365 F1_val=0.5387
+[16:27:00]   lr=3e-05 seed=0 época 2/6 loss=1.5368 F1_val=0.7264
+[16:27:51]   lr=3e-05 seed=0 época 3/6 loss=0.8614 F1_val=0.7280
+[16:28:36]   lr=3e-05 seed=0 época 4/6 loss=0.6083 F1_val=0.7518
+[16:29:23]   lr=3e-05 seed=0 época 5/6 loss=0.4822 F1_val=0.7522
+[16:30:07]   lr=3e-05 seed=0 época 6/6 loss=0.4209 F1_val=0.7606
+[16:30:08] Mejor HPO: lr=3e-05 épocas=6 F1_val=0.7606
+[16:30:53]   lr=3e-05 seed=0 época 1/6 loss=2.9360 F1_val=0.5501
+[16:31:37]   lr=3e-05 seed=0 época 2/6 loss=1.5366 F1_val=0.7229
+[16:32:22]   lr=3e-05 seed=0 época 3/6 loss=0.8701 F1_val=0.7398
+[16:33:06]   lr=3e-05 seed=0 época 4/6 loss=0.6121 F1_val=0.7558
+[16:33:50]   lr=3e-05 seed=0 época 5/6 loss=0.4854 F1_val=0.7517
+[16:34:35]   lr=3e-05 seed=0 época 6/6 loss=0.4229 F1_val=0.7560
+[16:34:39] Semilla 0: F1_test=0.8006 T=0.956 VRAM=2.105971712
+[16:35:24]   lr=3e-05 seed=1 época 1/6 loss=3.0421 F1_val=0.4661
+[16:36:08]   lr=3e-05 seed=1 época 2/6 loss=1.6815 F1_val=0.6928
+[16:36:52]   lr=3e-05 seed=1 época 3/6 loss=0.9255 F1_val=0.7377
+[16:37:36]   lr=3e-05 seed=1 época 4/6 loss=0.6422 F1_val=0.7466
+[16:38:20]   lr=3e-05 seed=1 época 5/6 loss=0.5065 F1_val=0.7557
+[16:39:06]   lr=3e-05 seed=1 época 6/6 loss=0.4335 F1_val=0.7630
+[16:39:11] Semilla 1: F1_test=0.7889 T=0.933 VRAM=2.103088128
+[16:39:56]   lr=3e-05 seed=2 época 1/6 loss=2.9146 F1_val=0.6098
+[16:40:40]   lr=3e-05 seed=2 época 2/6 loss=1.4539 F1_val=0.7252
+[16:41:24]   lr=3e-05 seed=2 época 3/6 loss=0.8534 F1_val=0.7429
+[16:42:08]   lr=3e-05 seed=2 época 4/6 loss=0.6084 F1_val=0.7515
+[16:42:52]   lr=3e-05 seed=2 época 5/6 loss=0.4655 F1_val=0.7604
+[16:43:36]   lr=3e-05 seed=2 época 6/6 loss=0.4062 F1_val=0.7571
+[16:43:40] Semilla 2: F1_test=0.7977 T=0.947 VRAM=2.097845248
+[16:44:25]   lr=3e-05 seed=3 época 1/6 loss=2.9789 F1_val=0.6143
+[16:45:09]   lr=3e-05 seed=3 época 2/6 loss=1.5663 F1_val=0.7099
+[16:45:54]   lr=3e-05 seed=3 época 3/6 loss=0.8659 F1_val=0.7453
+[16:46:38]   lr=3e-05 seed=3 época 4/6 loss=0.5987 F1_val=0.7613
+[16:47:22]   lr=3e-05 seed=3 época 5/6 loss=0.4794 F1_val=0.7529
+[16:48:06]   lr=3e-05 seed=3 época 6/6 loss=0.4102 F1_val=0.7538
+[16:48:10] Semilla 3: F1_test=0.7873 T=0.921 VRAM=2.097845248
+[16:48:57]   lr=3e-05 seed=4 época 1/6 loss=2.9584 F1_val=0.4757
+[16:49:41]   lr=3e-05 seed=4 época 2/6 loss=1.5980 F1_val=0.7022
+[16:50:25]   lr=3e-05 seed=4 época 3/6 loss=0.8922 F1_val=0.7534
+[16:51:09]   lr=3e-05 seed=4 época 4/6 loss=0.6248 F1_val=0.7605
+[16:51:53]   lr=3e-05 seed=4 época 5/6 loss=0.4931 F1_val=0.7642
+[16:52:38]   lr=3e-05 seed=4 época 6/6 loss=0.4120 F1_val=0.7667
+[16:52:42] Semilla 4: F1_test=0.7947 T=0.942 VRAM=2.096796672
+[16:52:43] FIN. F1 macro test = 0.7938 ± 0.0051 (5 semillas). Mándale a Ivan la carpeta 'salidas' en zip.
