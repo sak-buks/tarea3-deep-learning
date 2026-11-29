@@ -13,7 +13,7 @@ Dos partes: segmentación de instancias celulares (imágenes) y clasificación d
 │   ├── book/                  # Documentación y preregistro
 │   ├── outputs/seg_splits.csv # Particiones fijas para segmentación
 │   └── pyproject.toml
-├── companero_distilbert/      # Script autónomo de DistilBERT (parte NLP)
+├── distilbert/                # Script autónomo de DistilBERT (parte NLP)
 │   ├── distilbert_jarvis.py
 │   ├── nlp_dedup.parquet      # Datos de texto ya deduplicados
 │   └── LEEME.md               # Instrucciones de ejecución
@@ -21,7 +21,3 @@ Dos partes: segmentación de instancias celulares (imágenes) y clasificación d
 ```
 
 Los datos crudos (`jarvis/`, `sartorious/`), las salidas (`salidas/`) y los pesos de los modelos no se versionan.
-
-## Para mi compañero
-
-Corre la carpeta [`companero_distilbert/`](companero_distilbert/) siguiendo su [`LEEME.md`](companero_distilbert/LEEME.md). Necesitas una GPU NVIDIA; al terminar, comprime la carpeta `salidas` y envíamela.
