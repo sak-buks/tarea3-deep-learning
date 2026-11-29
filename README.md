@@ -13,11 +13,11 @@ Dos partes: segmentación de instancias celulares (imágenes) y clasificación d
 │   ├── book/                  # Documentación y preregistro
 │   ├── outputs/seg_splits.csv # Particiones fijas para segmentación
 │   └── pyproject.toml
-├── distilbert/                # Script autónomo de DistilBERT (parte NLP)
-│   ├── distilbert_jarvis.py
-│   ├── nlp_dedup.parquet      # Datos de texto ya deduplicados
-│   └── LEEME.md               # Instrucciones de ejecución
-└── PROMPT_CLAUDE_CODE_SEG.md  # Especificación de la parte de segmentación
+└── distilbert/                # Script autónomo de DistilBERT (parte NLP)
+    ├── distilbert_jarvis.py
+    ├── nlp_dedup.parquet      # Datos de texto ya deduplicados
+    ├── LEEME.md               # Instrucciones de ejecución
+    └── PROMPT_CLAUDE_CODE.md  # Prompt para ejecutarlo con Claude Code
 ```
 
 Los datos crudos (`jarvis/`, `sartorious/`), las salidas (`salidas/`) y los pesos de los modelos no se versionan.

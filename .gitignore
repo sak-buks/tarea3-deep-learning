@@ -23,3 +23,6 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
+
+# Prompts locales
+PROMPT_CLAUDE_CODE_SEG.md
