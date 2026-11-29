@@ -1,0 +1,25 @@
+# Archivos comprimidos
+*.zip
+
+# Datos crudos
+jarvis/
+sartorious/
+
+# Salidas de entrenamiento
+salidas/
+
+# Pesos de modelos
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
