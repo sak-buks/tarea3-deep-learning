@@ -82,7 +82,8 @@ print('tasa OOV en test (tokens):', round(np.mean([w not in voc_tr for w in te_t
 code("""# 3.2 Atajo léxico: ¿el título del cargo al inicio del documento nombra la categoría?
 def nombra_categoria(t, cat):
     head = ' '.join(t.split()[:8]).lower(); palabras = cat.lower().replace('-', ' ').split()
-    return any(p in head for p in palabras if len(p) > 2)
+    # palabras de 2 letras (p. ej. 'hr') se buscan como palabra completa; las demás como subcadena
+    return any(re.search(rf'{p}', head) if len(p) <= 2 else p in head for p in palabras)
 dd['titulo_nombra_cat'] = [nombra_categoria(t, c) for t, c in zip(dd.text, dd.Category)]
 print('fracción de documentos cuyas primeras 8 palabras contienen el nombre de su categoría:', dd.titulo_nombra_cat.mean().round(3))
 print(dd.groupby('Category').titulo_nombra_cat.mean().sort_values().round(2).to_string())""")

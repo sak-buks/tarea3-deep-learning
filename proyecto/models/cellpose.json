@@ -1,0 +1,13 @@
+{
+ "version": "cellpose-cyto2-ft-s0",
+ "archivo": "cellpose_cyto2_ft_s0",
+ "diametro": 19.93378448486328,
+ "niter": 200,
+ "cellprob_threshold": 0.0,
+ "flow_threshold": 0.4,
+ "info": {
+  "modelo": "Cellpose cyto2 fine-tuned",
+  "ap_test_s0": 0.2834,
+  "ap_val": 0.2567
+ }
+}

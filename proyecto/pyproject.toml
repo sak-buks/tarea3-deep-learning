@@ -13,8 +13,12 @@ dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "datasketch"]
 where = ["src"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 130
+
+[tool.ruff.lint]
+# errores reales (pyflakes y sintaxis); el estilo compacto (varias sentencias por línea) es deliberado
+select = ["F", "E9"]

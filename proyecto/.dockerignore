@@ -1,0 +1,7 @@
+outputs/
+notebooks/
+book/
+seg/
+logs/
+tests/
+**/__pycache__

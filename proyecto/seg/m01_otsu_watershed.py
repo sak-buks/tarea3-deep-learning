@@ -7,7 +7,7 @@ Los parámetros (sigma de suavizado, h, área mínima) se eligen por rejilla en 
 Uso: python m01_otsu_watershed.py [--n N]   (N imágenes por split, para pruebas)
 """
 from __future__ import annotations
-import argparse, itertools, json, time
+import argparse, itertools, time
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import common as C

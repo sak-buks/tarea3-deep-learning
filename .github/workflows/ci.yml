@@ -1,0 +1,37 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: proyecto
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: pip install -r requirements-ci.txt
+      - name: Lint (ruff)
+        run: ruff check src app tests scripts seg
+      - name: Pruebas unitarias, de datos y de la API
+        run: pytest -q
+  imagen:
+    needs: pruebas
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: proyecto
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir imagen
+        run: docker build -t tarea3-api .
+      - name: Prueba de humo
+        run: |
+          docker run -d -p 8000:8000 --name api tarea3-api
+          for i in $(seq 1 40); do curl -sf localhost:8000/health && break; sleep 3; done
+          curl -sf localhost:8000/ready
+          curl -sf -X POST localhost:8000/predict_text -H 'Content-Type: application/json' -d '{"text":"human resources recruitment"}'
+      - name: Auditoría de dependencias
+        run: pip install pip-audit && pip-audit -r requirements-api.lock || true

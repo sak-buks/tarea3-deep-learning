@@ -1,0 +1,16 @@
+{
+ "friedman_stat": 450.03448275862047,
+ "friedman_p": 4.3656349325818546e-93,
+ "n_imagenes": 87,
+ "rangos_medios": {
+  "cellpose_cyto2_ft": 1.6781609195402298,
+  "maskrcnn_swint": 2.574712643678161,
+  "hovernet": 3.6206896551724137,
+  "unetpp": 3.6551724137931036,
+  "sam_vitb_box_maskrcnn_swint": 3.781609195402299,
+  "cellpose_cyto2_zeroshot": 6.632183908045977,
+  "sam_vitb_auto": 6.908045977011494,
+  "otsu_watershed": 7.149425287356322
+ },
+ "cd_nemenyi": 1.1256399973493743
+}

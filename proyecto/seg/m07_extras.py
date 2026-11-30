@@ -54,7 +54,7 @@ def eval_preds(name, seed, I, preds, probs, info):
 
 def loco(a, log):
     import torch
-    s = C.splits(); ct = C.cell_types()
+    ct = C.cell_types()
     cfg = U.full_cfg()
     I_te, Xte, _ = C.load_split("test")
     for tipo in ["astro", "cort", "shsy5y"]:

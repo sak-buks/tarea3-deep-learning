@@ -1,0 +1,55 @@
+{
+ "orden_global": [
+  "cellpose_cyto2_ft",
+  "maskrcnn_swint",
+  "hovernet",
+  "unetpp",
+  "sam_vitb_box_maskrcnn_swint",
+  "cellpose_cyto2_zeroshot",
+  "sam_vitb_auto",
+  "otsu_watershed"
+ ],
+ "orden_por_tipo": {
+  "astro": [
+   "maskrcnn_swint",
+   "cellpose_cyto2_ft",
+   "sam_vitb_box_maskrcnn_swint",
+   "unetpp",
+   "cellpose_cyto2_zeroshot",
+   "hovernet",
+   "otsu_watershed",
+   "sam_vitb_auto"
+  ],
+  "cort": [
+   "cellpose_cyto2_ft",
+   "maskrcnn_swint",
+   "hovernet",
+   "unetpp",
+   "sam_vitb_box_maskrcnn_swint",
+   "cellpose_cyto2_zeroshot",
+   "sam_vitb_auto",
+   "otsu_watershed"
+  ],
+  "shsy5y": [
+   "cellpose_cyto2_ft",
+   "hovernet",
+   "maskrcnn_swint",
+   "unetpp",
+   "sam_vitb_box_maskrcnn_swint",
+   "cellpose_cyto2_zeroshot",
+   "otsu_watershed",
+   "sam_vitb_auto"
+  ]
+ },
+ "identico_en_los_tres": false,
+ "spearman_con_global": {
+  "astro": 0.7857142857142858,
+  "cort": 1.0,
+  "shsy5y": 0.9523809523809524
+ },
+ "mejor_por_tipo": {
+  "astro": "maskrcnn_swint",
+  "cort": "cellpose_cyto2_ft",
+  "shsy5y": "cellpose_cyto2_ft"
+ }
+}

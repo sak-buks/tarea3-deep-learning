@@ -1,0 +1,41 @@
+{
+ "version": "lr-tfidf-1.0",
+ "clases": [
+  "ACCOUNTANT",
+  "ADVOCATE",
+  "AGRICULTURE",
+  "APPAREL",
+  "ARTS",
+  "AUTOMOBILE",
+  "AVIATION",
+  "BANKING",
+  "BPO",
+  "BUSINESS-DEVELOPMENT",
+  "CHEF",
+  "CONSTRUCTION",
+  "CONSULTANT",
+  "DESIGNER",
+  "DIGITAL-MEDIA",
+  "ENGINEERING",
+  "FINANCE",
+  "FITNESS",
+  "HEALTHCARE",
+  "HR",
+  "INFORMATION-TECHNOLOGY",
+  "PUBLIC-RELATIONS",
+  "SALES",
+  "TEACHER"
+ ],
+ "hiperparametros": {
+  "C": 4.430375245218266,
+  "min_df": 4,
+  "ngram": 2,
+  "max_features": null
+ },
+ "info": {
+  "modelo": "TF-IDF + regresión logística",
+  "f1_macro_test_s0": 0.6186,
+  "f1_macro_val_hpo": 0.5798,
+  "datos": "outputs/nlp_dedup.parquet (train+val)"
+ }
+}

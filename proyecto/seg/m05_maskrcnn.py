@@ -195,7 +195,7 @@ def main():
         if logs:
             curva = [json.loads(l) for l in logs[-1].read_text().splitlines() if l.strip()]
         C.write_run(d, {"modelo": name, "semilla": seed, "hiperparametros": {"config_base": "mask-rcnn_swin-t-p4-w7_fpn_1x_coco",
-                        "pesos_iniciales": CKPT_URL, "escala": SCALE, "anchor_scales": [4], "max_per_img": 1000, "epocas": a.epocas,
+                        "pesos_iniciales": CKPT_URL, "anchor_scales": [4], "max_per_img": 1000, "epocas": a.epocas,
                         "lr": a.lr, "optimizador": "AdamW wd 0.05 (AMP)", "batch": a.bs, "escala": a.escala}, "post_proceso": {"score_thr": thr},
                         "ap_val": ap_val, "rejilla_post": [{"cfg": {"score_thr": t}, "ap_val": v} for t, v in res],
                         "seg_entreno": t_train, "epocas": a.epocas, "curvas": {"mmdet_scalars": curva},

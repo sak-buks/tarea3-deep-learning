@@ -20,7 +20,6 @@ MIN_AREA = 10                                        # se aplica remove_small(10
 
 
 def load_sam():
-    import torch
     from segment_anything import sam_model_registry
     if not CKPT.exists():
         CKPT.parent.mkdir(parents=True, exist_ok=True)

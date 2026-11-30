@@ -1,0 +1,15 @@
+# Dependencias bloqueadas de la imagen de inferencia (CPU). Versiones del entorno donde se validó (t3_seg).
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+python-multipart==0.0.34
+numpy==2.0.2
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+pillow==13.0.0
+datasketch==2.0.0
+torch==2.6.0
+cellpose==3.1.1.2
