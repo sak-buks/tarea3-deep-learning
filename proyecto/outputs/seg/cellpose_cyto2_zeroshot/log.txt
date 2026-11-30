@@ -1,0 +1,3 @@
+[2026-11-29 18:15:10] Inicio {'modo': 'zeroshot', 'seeds': [0, 1, 2], 'epocas': 100, 'prueba': False}
+[2026-11-29 18:17:03] cellpose_cyto2_zeroshot: 87 imágenes, 1.10 s/imagen, diámetro estimado medio 30.1
+[2026-11-29 18:17:52] cellpose_cyto2_zeroshot: AP_test=0.0392

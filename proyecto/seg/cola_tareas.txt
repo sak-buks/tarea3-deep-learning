@@ -1,0 +1,25 @@
+# id | entorno | argumentos (script y opciones). Orden = prioridad. Estimaciones medidas con la GPU sola (RTX 3060 6 GB).
+# Total 1-7 ≈ 19 h; con extras (8) ≈ 22.5 h.
+#                                                                                   estimado
+01_otsu            | t3_seg | m01_otsu_watershed.py                                 # 0.1 h (hecho)
+02_unetpp_hpo      | t3_seg | m02_unetpp.py --modo hpo                              # 1.0 h  (4 trials x 15 épocas x 0.9 min)
+02_unetpp_final    | t3_seg | m02_unetpp.py --modo final --seeds 0 1 2              # 2.8 h  (≤60 épocas, paciencia 5; + sin_hmax)
+03_cellpose_zs     | t3_seg | m03_cellpose.py --modo zeroshot                       # 0.2 h
+03_cellpose_ft     | t3_seg | m03_cellpose.py --modo finetune --seeds 0 1 2 --epocas 100   # 2.7 h (26 s/época + flujos)
+04_maskrcnn        | mmdet  | m05_maskrcnn.py --seeds 0 --epocas 12                 # ~4 h: ~22 min/época (desborde de VRAM con muchas células)
+04_maskrcnn_eval   | t3_seg | evaluar.py --modelo maskrcnn_swint                    # 0.1 h
+05_hovernet        | t3_seg | m04_hovernet.py --seeds 0 1 2                         # 2.0 h  (≤120 épocas x 22 s, paciencia 5)
+06_sam_box_gt      | t3_seg | m06_sam.py --modo box_gt                              # 0.1 h
+06_sam_box_det     | t3_seg | m06_sam.py --modo box_det --fuente maskrcnn_swint/s0  # 0.1 h
+06_sam_auto        | t3_seg | m06_sam.py --modo auto                                # 1.0 h  (~40 s/imagen)
+07_abl_sin_borde   | t3_seg | m02_unetpp.py --modo final --variante sin_borde --seeds 0 1 2   # 2.3 h
+07_abl_sin_aug     | t3_seg | m02_unetpp.py --modo final --variante sin_aug --seeds 0 1 2     # 2.3 h
+07_abl_loss_ce     | t3_seg | m02_unetpp.py --modo final --variante loss_ce --seeds 0 1 2     # 2.3 h
+08_robustez        | t3_seg | m07_extras.py --modo robustez                         # 0.3 h
+08_tta             | t3_seg | m07_extras.py --modo tta                              # 0.5 h
+08_eficiencia      | t3_seg | m07_extras.py --modo eficiencia                       # 0.1 h
+08_loco            | t3_seg | m07_extras.py --modo loco                             # 2.3 h
+99_empaquetar      | t3_seg | empaquetar.py                                         # 0.1 h
+04_maskrcnn_s12    | mmdet  | m05_maskrcnn.py --seeds 1 2 --epocas 12             # ~9 h, opcional: solo si da el tiempo
+04_maskrcnn_eval2  | t3_seg | evaluar.py --modelo maskrcnn_swint                    # 0.1 h
+99_empaquetar2     | t3_seg | empaquetar.py                                         # 0.1 h  (rehace el zip con s1-s2)

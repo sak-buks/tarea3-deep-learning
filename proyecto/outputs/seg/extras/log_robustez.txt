@@ -1,0 +1,10 @@
+[2026-11-30 02:42:00] Inicio {'modo': 'robustez', 'seeds': [0, 1, 2], 'epochs': 60, 'max_min': 90.0}
+[2026-11-30 02:43:19]   unetpp_pert_blur_s2 s0: AP_test=0.0185
+[2026-11-30 02:44:21]   unetpp_pert_ruido_s10 s0: AP_test=0.1869
+[2026-11-30 02:45:21]   unetpp_pert_contraste_x0.6 s0: AP_test=0.2226
+[2026-11-30 02:46:31]   unetpp_pert_blur_s2 s1: AP_test=0.0196
+[2026-11-30 02:47:34]   unetpp_pert_ruido_s10 s1: AP_test=0.1623
+[2026-11-30 02:48:35]   unetpp_pert_contraste_x0.6 s1: AP_test=0.2225
+[2026-11-30 02:49:45]   unetpp_pert_blur_s2 s2: AP_test=0.0175
+[2026-11-30 02:50:46]   unetpp_pert_ruido_s10 s2: AP_test=0.1983
+[2026-11-30 02:51:47]   unetpp_pert_contraste_x0.6 s2: AP_test=0.2093

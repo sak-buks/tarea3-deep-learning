@@ -1,0 +1,35 @@
+{
+ "modelo": "unetpp_pert_ruido_s10",
+ "semilla": 2,
+ "perturbacion": {
+  "tipo": "ruido",
+  "valor": 10.0
+ },
+ "modelo_base": "unetpp/s2",
+ "post_proceso": {
+  "t_fg": 0.6,
+  "h": 2.0,
+  "min_area": 25,
+  "use_hmax": true
+ },
+ "seg_entreno": 0.0,
+ "versiones": {
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "2.0.2",
+  "pandas": "3.1.1",
+  "scipy": "1.17.1",
+  "scikit-image": "0.26.0",
+  "scikit-learn": "1.9.1",
+  "opencv-python-headless": "5.1.0.95",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "keras": "3.15.1",
+  "cellpose": "3.1.1.2",
+  "segment-anything": "1.0",
+  "optuna": "5.1.0",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+ },
+ "fecha": "2026-11-30 02:50:46"
+}

@@ -1,0 +1,37 @@
+{
+ "modelo": "sam_vitb_auto",
+ "semilla": 0,
+ "hiperparametros": {
+  "checkpoint": "sam_vit_b_01ec64",
+  "modo": "auto",
+  "points_per_side": 48,
+  "points_per_batch": 128,
+  "pred_iou_thresh": 0.8,
+  "stability_score_thresh": 0.85,
+  "box_nms_thresh": 0.7,
+  "min_mask_region_area": 0
+ },
+ "seg_entreno": 0.0,
+ "seg_inferencia_por_imagen": 29.508153463232105,
+ "vram_pico_gb": 4.159178752,
+ "n_parametros": 93735472,
+ "versiones": {
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "2.0.2",
+  "pandas": "3.1.1",
+  "scipy": "1.17.1",
+  "scikit-image": "0.26.0",
+  "scikit-learn": "1.9.1",
+  "opencv-python-headless": "5.1.0.95",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "keras": "3.15.1",
+  "cellpose": "3.1.1.2",
+  "segment-anything": "1.0",
+  "optuna": "5.1.0",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+ },
+ "fecha": "2026-11-29 23:16:26"
+}

@@ -26,3 +26,11 @@ venv/
 
 # Prompts locales
 PROMPT_CLAUDE_CODE_SEG.md
+
+# Artefactos locales de la segmentación
+*.db
+proyecto/seg/logs/
+proyecto/seg/cola_estado/
+proyecto/logs/
+proyecto/outputs/nlp/*.keras
+desde_nube/

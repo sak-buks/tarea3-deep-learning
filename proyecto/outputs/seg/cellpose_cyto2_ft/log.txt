@@ -1,0 +1,13 @@
+[2026-11-29 18:17:54] Inicio {'modo': 'finetune', 'seeds': [0, 1, 2], 'epocas': 100, 'prueba': False}
+[2026-11-29 18:18:07] === cellpose_cyto2_ft semilla 0: 100 épocas
+[2026-11-29 18:50:49]   entrenado en 32.7 min; diam_labels=19.9; loss final 0.4480
+[2026-11-29 18:54:58]   umbrales {'cellprob_threshold': 0.0, 'flow_threshold': 0.4} AP_val=0.2567
+[2026-11-29 18:56:49]   cellpose_cyto2_ft s0: AP_test=0.2834
+[2026-11-29 18:56:49] === cellpose_cyto2_ft semilla 1: 100 épocas
+[2026-11-29 19:25:35]   entrenado en 28.8 min; diam_labels=19.9; loss final 0.4491
+[2026-11-29 19:29:40]   umbrales {'cellprob_threshold': 0.0, 'flow_threshold': 0.4} AP_val=0.2555
+[2026-11-29 19:31:35]   cellpose_cyto2_ft s1: AP_test=0.2848
+[2026-11-29 19:31:35] === cellpose_cyto2_ft semilla 2: 100 épocas
+[2026-11-29 19:58:23]   entrenado en 26.8 min; diam_labels=19.9; loss final 0.4486
+[2026-11-29 20:02:32]   umbrales {'cellprob_threshold': 0.0, 'flow_threshold': 0.4} AP_val=0.2578
+[2026-11-29 20:04:28]   cellpose_cyto2_ft s2: AP_test=0.2817

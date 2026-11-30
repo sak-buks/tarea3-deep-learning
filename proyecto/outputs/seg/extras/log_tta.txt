@@ -1,0 +1,4 @@
+[2026-11-30 02:51:50] Inicio {'modo': 'tta', 'seeds': [0, 1, 2], 'epochs': 60, 'max_min': 90.0}
+[2026-11-30 02:53:57]   unetpp_tta s0: AP_test=0.2277; Spearman(entropía, AP) = -0.804 (p=6.38e-21)
+[2026-11-30 02:55:55]   unetpp_tta s1: AP_test=0.2237; Spearman(entropía, AP) = -0.752 (p=4.7e-17)
+[2026-11-30 02:57:53]   unetpp_tta s2: AP_test=0.2118; Spearman(entropía, AP) = -0.797 (p=2.78e-20)

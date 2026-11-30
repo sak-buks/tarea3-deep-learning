@@ -1,0 +1,180 @@
+{
+ "modelo": "otsu_watershed",
+ "semilla": 0,
+ "hiperparametros": {
+  "sigma": 1.0,
+  "h": 3.0,
+  "min_area": 40
+ },
+ "ap_val": 0.02050458192818408,
+ "rejilla": [
+  {
+   "cfg": {
+    "sigma": 1.0,
+    "h": 3.0,
+    "min_area": 40
+   },
+   "ap_val": 0.02050458192818408
+  },
+  {
+   "cfg": {
+    "sigma": 1.0,
+    "h": 3.0,
+    "min_area": 15
+   },
+   "ap_val": 0.020488862457996523
+  },
+  {
+   "cfg": {
+    "sigma": 1.0,
+    "h": 1.0,
+    "min_area": 40
+   },
+   "ap_val": 0.016746866049949707
+  },
+  {
+   "cfg": {
+    "sigma": 2.0,
+    "h": 6.0,
+    "min_area": 15
+   },
+   "ap_val": 0.016402297987141115
+  },
+  {
+   "cfg": {
+    "sigma": 2.0,
+    "h": 6.0,
+    "min_area": 40
+   },
+   "ap_val": 0.016401950308590797
+  },
+  {
+   "cfg": {
+    "sigma": 2.0,
+    "h": 1.0,
+    "min_area": 40
+   },
+   "ap_val": 0.016057996174699198
+  },
+  {
+   "cfg": {
+    "sigma": 2.0,
+    "h": 3.0,
+    "min_area": 40
+   },
+   "ap_val": 0.01485200791507893
+  },
+  {
+   "cfg": {
+    "sigma": 2.0,
+    "h": 3.0,
+    "min_area": 15
+   },
+   "ap_val": 0.014807792941625675
+  },
+  {
+   "cfg": {
+    "sigma": 2.0,
+    "h": 1.0,
+    "min_area": 15
+   },
+   "ap_val": 0.013872717783190776
+  },
+  {
+   "cfg": {
+    "sigma": 1.0,
+    "h": 6.0,
+    "min_area": 15
+   },
+   "ap_val": 0.012422038095724845
+  },
+  {
+   "cfg": {
+    "sigma": 1.0,
+    "h": 6.0,
+    "min_area": 40
+   },
+   "ap_val": 0.012419554997891727
+  },
+  {
+   "cfg": {
+    "sigma": 1.0,
+    "h": 1.0,
+    "min_area": 15
+   },
+   "ap_val": 0.012389762397710622
+  },
+  {
+   "cfg": {
+    "sigma": 3.0,
+    "h": 6.0,
+    "min_area": 15
+   },
+   "ap_val": 0.011705882878523841
+  },
+  {
+   "cfg": {
+    "sigma": 3.0,
+    "h": 6.0,
+    "min_area": 40
+   },
+   "ap_val": 0.011705882878523841
+  },
+  {
+   "cfg": {
+    "sigma": 3.0,
+    "h": 1.0,
+    "min_area": 40
+   },
+   "ap_val": 0.011622646796484289
+  },
+  {
+   "cfg": {
+    "sigma": 3.0,
+    "h": 1.0,
+    "min_area": 15
+   },
+   "ap_val": 0.01092422009219178
+  },
+  {
+   "cfg": {
+    "sigma": 3.0,
+    "h": 3.0,
+    "min_area": 40
+   },
+   "ap_val": 0.010371138177430728
+  },
+  {
+   "cfg": {
+    "sigma": 3.0,
+    "h": 3.0,
+    "min_area": 15
+   },
+   "ap_val": 0.010348773734869627
+  }
+ ],
+ "seg_entreno": 253.87111449241638,
+ "seg_inferencia_por_imagen": 0.32033910696533907,
+ "vram_pico_gb": null,
+ "n_parametros": 0,
+ "nota": "Determinista: una sola 'semilla'.",
+ "versiones": {
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "2.0.2",
+  "pandas": "3.1.1",
+  "scipy": "1.17.1",
+  "scikit-image": "0.26.0",
+  "scikit-learn": "1.9.1",
+  "opencv-python-headless": "5.1.0.95",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "keras": "3.15.1",
+  "cellpose": "3.1.1.2",
+  "segment-anything": "1.0",
+  "optuna": "5.1.0",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+ },
+ "fecha": "2026-11-29 15:00:16"
+}

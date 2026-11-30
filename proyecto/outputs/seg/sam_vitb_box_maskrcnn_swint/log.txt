@@ -1,0 +1,3 @@
+[2026-11-29 22:31:13] Inicio {'modo': 'box_det', 'fuente': 'maskrcnn_swint/s0', 'prueba': False}
+[2026-11-29 22:32:26] sam_vitb_box_maskrcnn_swint: 0.76 s/imagen
+[2026-11-29 22:32:57] sam_vitb_box_maskrcnn_swint: AP_test=0.2133

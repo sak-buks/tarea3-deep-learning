@@ -1,0 +1,3 @@
+[2026-11-29 22:28:48] Inicio {'modo': 'box_gt', 'fuente': 'maskrcnn_swint/s0', 'prueba': False}
+[2026-11-29 22:30:35] sam_vitb_box_gt_oraculo: 1.15 s/imagen
+[2026-11-29 22:31:10] sam_vitb_box_gt_oraculo: AP_test=0.3388

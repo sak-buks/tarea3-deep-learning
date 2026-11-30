@@ -1,0 +1,13 @@
+[2026-11-29 20:04:32] Inicio {'seeds': [0, 1, 2], 'epocas': 12, 'bs': 1, 'lr': 5e-05, 'escala': 1.5, 'prueba': False}
+[2026-11-29 20:05:38] === maskrcnn_swint semilla 0: 12 épocas
+[2026-11-29 21:16:34] Inicio {'seeds': [0], 'epocas': 12, 'bs': 1, 'lr': 5e-05, 'escala': 1.5, 'prueba': False}
+[2026-11-29 21:16:45] === maskrcnn_swint semilla 0: 12 épocas
+[2026-11-29 21:52:58]   umbral de score 0.5 AP_val=0.2379  ([(0.5, 0.23794981970058324), (0.6, 0.23601136760095134), (0.4, 0.2357378633233189), (0.7, 0.23006013851427712), (0.3, 0.22798287605631992)])
+[2026-11-29 21:57:05]   maskrcnn_swint s0: predicciones de test guardadas (2.83 s/imagen); falta evaluar en t3_seg
+[2026-11-30 03:56:16] Inicio {'seeds': [1, 2], 'epocas': 12, 'bs': 1, 'lr': 5e-05, 'escala': 1.5, 'prueba': False}
+[2026-11-30 03:56:27] === maskrcnn_swint semilla 1: 12 épocas
+[2026-11-30 04:42:59]   umbral de score 0.5 AP_val=0.2341  ([(0.5, 0.23410350964605292), (0.6, 0.23163977042503775), (0.4, 0.2312198849914282), (0.7, 0.22434276509566564), (0.3, 0.22025972338784403)])
+[2026-11-30 04:46:40]   maskrcnn_swint s1: predicciones de test guardadas (2.53 s/imagen); falta evaluar en t3_seg
+[2026-11-30 04:46:41] === maskrcnn_swint semilla 2: 12 épocas
+[2026-11-30 09:32:03]   umbral de score 0.5 AP_val=0.2328  ([(0.5, 0.23284762808008508), (0.4, 0.23036132358615172), (0.6, 0.22986855798249248), (0.7, 0.22229521232185845), (0.3, 0.2210183332523103)])
+[2026-11-30 09:32:25]   maskrcnn_swint s2: predicciones de test guardadas (0.26 s/imagen); falta evaluar en t3_seg

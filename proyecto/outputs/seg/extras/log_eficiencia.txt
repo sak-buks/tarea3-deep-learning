@@ -1,0 +1,19 @@
+[2026-11-30 02:57:57] Inicio {'modo': 'eficiencia', 'seeds': [0, 1, 2], 'epochs': 60, 'max_min': 90.0}
+[2026-11-30 02:58:13]                          modelo  n_parametros  seg_entreno_s0  seg_inferencia_por_imagen  vram_pico_gb  gflops_por_imagen
+0             cellpose_cyto2_ft     6600845.0     1962.049389                   0.773538      2.260338         372.065894
+1       cellpose_cyto2_zeroshot     6600845.0        0.000000                   1.103896      0.555630         372.065894
+2                      hovernet    27594244.0      527.499422                   0.170756      1.383008         131.461874
+3                maskrcnn_swint    47369424.0     1965.460369                   2.830930      5.212131                NaN
+4                otsu_watershed           0.0      253.871114                   0.320339           NaN                NaN
+5                 sam_vitb_auto    93735472.0        0.000000                  29.508153      4.159179         972.077335
+6       sam_vitb_box_gt_oraculo    93735472.0        0.000000                   1.151723      4.340092         972.077335
+7   sam_vitb_box_maskrcnn_swint    93735472.0        0.000000                   0.763428      4.159014         972.077335
+8                        unetpp     2295516.0     1789.421355                   0.303330      3.937541          97.882178
+9            unetpp_abl_loss_ce     2295516.0      652.703802                   0.279131      3.937541          97.882178
+10           unetpp_abl_sin_aug     2295516.0     1561.988543                   0.281413      3.937541          97.882178
+11         unetpp_abl_sin_borde     2295448.0     1263.965017                   0.288912      3.914210          97.882178
+12          unetpp_abl_sin_hmax     2295516.0     1789.421355                   0.170716      3.937541          97.882178
+13          unetpp_pert_blur_s2           NaN        0.000000                        NaN           NaN          97.882178
+14   unetpp_pert_contraste_x0.6           NaN        0.000000                        NaN           NaN          97.882178
+15        unetpp_pert_ruido_s10           NaN        0.000000                        NaN           NaN          97.882178
+16                   unetpp_tta           NaN        0.000000                   0.895037           NaN          97.882178
