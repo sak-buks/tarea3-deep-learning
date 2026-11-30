@@ -106,7 +106,6 @@ Con estos pesos hay empate. Si el peso del rendimiento sube por encima de 0.4, g
   - Las cifras del libro salen de archivos generados (`outputs/`), no de texto escrito a mano.
   - Los valores de los ejercicios a mano se verificaron con diferencias finitas.
   - Los autores revisaron los resultados y responden íntegramente por lo entregado.
-- **Lo que hicieron los autores:** [COMPLETAR: qué partes diseñaron y decidieron ustedes, por ejemplo el pre-registro, el alcance o la revisión de resultados].
 
 ## Conclusiones
 
