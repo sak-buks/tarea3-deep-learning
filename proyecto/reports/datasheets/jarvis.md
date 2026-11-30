@@ -30,4 +30,4 @@ Formato adaptado de Gebru et al. (2021).
 
 **Usos no previstos.** **Tomar decisiones automáticas sobre candidatos reales.** Ver la discusión de equidad y riesgo.
 
-**Privacidad.** Los textos de hojas de vida no se redistribuyen en el repositorio; solo se versionan los IDs de las particiones y las predicciones.
+**Privacidad.** El conjunto es público y viene anonimizado. El repositorio incluye la versión deduplicada (`nlp_dedup.parquet`) para que el análisis sea reproducible. Quedan restos de PII (correos y teléfonos en < 3 % de los documentos), que deberían eliminarse antes de cualquier uso fuera de la docencia.

@@ -1,0 +1,41 @@
+{
+ "friedman_p": 4.0919815870916326e-50,
+ "rangos_medios": {
+  "distilbert": 3.5483870967741935,
+  "nbsvm": 3.745967741935484,
+  "bilstm": 3.8306451612903225,
+  "cnn": 3.9153225806451615,
+  "xgb": 3.971774193548387,
+  "lr": 4.225806451612903,
+  "fasttext": 4.762096774193548
+ },
+ "H4": {
+  "dif_f1_distilbert_menos_xgb": 0.10180845069418398,
+  "p_mcnemar_holm": 2.78953484105838e-07,
+  "p_nb_holm": 0.004395087424720846,
+  "refutada": true
+ },
+ "H5": {
+  "T_por_semilla": [
+   0.956,
+   0.933,
+   0.947,
+   0.921,
+   0.942
+  ],
+  "ece_sin_calibrar": 0.07632196161938025,
+  "ece_calibrado": 0.05990673747434409,
+  "exactitud_igual": true,
+  "refutada": true
+ },
+ "atajo_titulo_servido": {
+  "f1_completo": 0.7742074013865382,
+  "f1_sin_primeras_8": 0.7483063309692972,
+  "f1_solo_primeras_8": 0.30046289971638
+ },
+ "contrafactual_pronombres_servido": {
+  "docs_con_pronombres": 16,
+  "cambio_de_etiqueta": 0.0,
+  "cambio_medio_prob_max": 0.0004426404086253378
+ }
+}

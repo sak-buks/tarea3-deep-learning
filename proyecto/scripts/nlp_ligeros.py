@@ -203,6 +203,32 @@ def w2v_matrix(df_train, vocab, dim, sg, seed):
     return E, cubiertas / len(vocab)
 
 
+def AtencionEnmascarada():
+    """Pooling por atención aditiva simple con la máscara de padding aplicada explícitamente (la versión con
+    layers.Softmax fallaba en Keras 3 porque la máscara (B, T) no se difunde a los puntajes (B, T, 1))."""
+    import keras
+    from keras import layers, ops
+
+    class _Atencion(layers.Layer):
+        def __init__(self, **kw):
+            super().__init__(**kw); self.supports_masking = True
+
+        def build(self, shape):
+            self.w = layers.Dense(1); self.w.build(shape)
+
+        def call(self, x, mask=None):
+            s = ops.squeeze(self.w(x), -1)
+            if mask is not None:
+                s = ops.where(mask, s, ops.full_like(s, -1e9))
+            a = ops.softmax(s, axis=1)
+            return ops.sum(ops.expand_dims(a, -1) * x, axis=1)
+
+        def compute_mask(self, x, mask=None):
+            return None
+
+    return _Atencion()
+
+
 def keras_model(tipo, p, n_cls, E):
     import keras
     from keras import layers
@@ -215,7 +241,7 @@ def keras_model(tipo, p, n_cls, E):
         if p["pooling"] == "max":
             x = layers.GlobalMaxPooling1D()(x)
         elif p["pooling"] == "atencion":
-            a = layers.Dense(1)(x); a = layers.Softmax(axis=1)(a); x = layers.Dot(axes=1)([a, x]); x = layers.Flatten()(x)
+            x = AtencionEnmascarada()(x)   # softmax sobre posiciones válidas (respeta la máscara de padding)
     else:
         x = layers.concatenate([layers.GlobalMaxPooling1D()(layers.Conv1D(p["filters"], k, activation="relu")(x)) for k in (2, 3, 4, 5)])
     x = layers.Dropout(p["dropout_rate"])(x)

@@ -1,0 +1,15 @@
+dominio,deriva,alfa,metrica,valor
+imagen,desenfoque,0.0,ap,0.22356903323604713
+imagen,desenfoque,0.1,ap,0.22238362264117625
+imagen,desenfoque,0.2,ap,0.1994723173515487
+imagen,desenfoque,0.3,ap,0.14666613392655242
+imagen,desenfoque,0.5,ap,0.04395080851410169
+imagen,desenfoque,0.7,ap,0.016162794592438877
+imagen,desenfoque,1.0,ap,0.007016696113498075
+imagen,ruido,0.0,ap,0.22356903323604713
+imagen,ruido,0.1,ap,0.22139773488038805
+imagen,ruido,0.2,ap,0.21520601736112815
+imagen,ruido,0.3,ap,0.20009080975066595
+imagen,ruido,0.5,ap,0.1763190499900646
+imagen,ruido,0.7,ap,0.1661303524368146
+imagen,ruido,1.0,ap,0.12678370659729235

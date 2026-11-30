@@ -1,0 +1,13 @@
+deriva,alfa,auc,poder
+imagen_desenfoque,0.1,0.41717499999999996,0.035
+imagen_desenfoque,0.2,1.0,1.0
+imagen_desenfoque,0.3,1.0,1.0
+imagen_desenfoque,0.5,1.0,1.0
+imagen_desenfoque,0.7,1.0,1.0
+imagen_desenfoque,1.0,1.0,1.0
+imagen_ruido,0.1,0.6205499999999999,0.145
+imagen_ruido,0.2,0.9949374999999999,0.995
+imagen_ruido,0.3,1.0,1.0
+imagen_ruido,0.5,1.0,1.0
+imagen_ruido,0.7,1.0,1.0
+imagen_ruido,1.0,1.0,1.0

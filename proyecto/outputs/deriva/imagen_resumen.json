@@ -1,0 +1,16 @@
+[
+ {
+  "deriva": "imagen_desenfoque",
+  "umbral": 0.31085271317829455,
+  "falsas_alarmas": 0.035,
+  "retardo_mediano": 5.0,
+  "retardo_p90": 5.0
+ },
+ {
+  "deriva": "imagen_ruido",
+  "umbral": 0.3117054263565888,
+  "falsas_alarmas": 0.065,
+  "retardo_mediano": 3.5,
+  "retardo_p90": 5.0
+ }
+]

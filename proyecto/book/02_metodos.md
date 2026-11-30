@@ -67,3 +67,5 @@ Además, con los pesos ya entrenados se hicieron TTA diedral, robustez ante dese
 9. **FastText** requirió corregir una incompatibilidad de la librería con NumPy 2 (`np.array(copy=False)` → `np.asarray`) en el entorno. El modelo no cambia.
 10. **Calibración de píxel** solo para U-Net++, porque es el único con mapas de probabilidad regenerables a partir de pesos guardados. Para Mask R-CNN, Otsu y SAM no hay mapa de probabilidad natural y el AUC se declara no aplicable.
 11. **Lectura de imágenes con `cv2.imdecode`**, por rutas con caracteres no ASCII. Es equivalente a `cv2.imread`.
+12. **BiLSTM con *pooling* por atención:** la implementación original de `nlp_ligeros.py` fallaba en Keras 3, porque la máscara de *padding* (B, T) no se difunde a los puntajes de atención (B, T, 1). Se sustituyó por una capa equivalente que aplica la máscara explícitamente antes del softmax. Las variantes «último estado» y «máx.» no cambian.
+13. **Atajo del título en el EDA de NLP:** el filtro `len(p) > 2` excluía «hr» y daba 0 % para HR. Se corrigió (palabras de 2 letras como palabra completa) y la fracción global pasa de 0.629 a 0.673.

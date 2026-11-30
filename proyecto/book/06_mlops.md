@@ -12,7 +12,7 @@
 
   DistilBERT (0.794) no se sirve. Su ventaja de +0.02 de F1 está por debajo de δ = 0.03, y exigiría GPU o mucha más latencia y una imagen de varios GB; además, sus pesos no se versionan.
 - **Prueba de humo local** con los artefactos reales:
-  - `/predict_text` responde en ~70 ms.
+  - `/predict_text` (NB-SVM) responde con p50 = 12.8 ms y p95 = 21.1 ms por documento en CPU.
   - `/predict_image` responde en 7.3 s por imagen en CPU, con 183 instancias frente a 247 de la referencia en la imagen probada.
 - **Docker** (`Dockerfile`): imagen multi-etapa sobre `python:3.11-slim`, con usuario no root, dependencias bloqueadas (`requirements-api.lock`, torch CPU) y `HEALTHCHECK`. No incluye datos de entrenamiento (`.dockerignore` excluye `outputs/`, `notebooks/` y `seg/`).
 - **CI** (`.github/workflows/ci.yml`):
@@ -43,7 +43,15 @@
 
 **Imagen** (U-Net++ s0; señales: varianza del Laplaciano, DE de intensidad, fracción de primer plano predicha y número de instancias): ver la tabla `outputs/deriva/imagen_*` y la figura `book/figures/deriva_imagen.png`. Resumen:
 
-IMAGEN_DERIVA
+| Deriva | AUC del detector con α = 0.1 / 0.2 / ≥ 0.3 | Falsas alarmas | Retardo mediano (p90) | AP con α = 0 / 0.2 / 0.3 / 0.5 / 1 |
+|---|---|---|---|---|
+| Desenfoque (σ = 3α px) | 0.42 / 1.00 / 1.00 | 3.5 % | 5 ventanas (5) | 0.224 / 0.200 / 0.147 / 0.044 / 0.007 |
+| Ruido gaussiano (sd = 25α) | 0.62 / 0.995 / 1.00 | 6.5 % | 3.5 ventanas (5) | 0.224 / 0.215 / 0.200 / 0.176 / 0.127 |
+
+- **El desenfoque leve no se detecta, pero tampoco daña.** Con α = 0.1 (σ = 0.3 px) el detector no distingue la ventana (AUC 0.42), y el AP tampoco cambia (0.222).
+- **Desde σ = 0.6 px el poder es del 100 %.** El AP ha caído 0.024 en ese punto, por debajo de δ, así que el monitor alerta antes de que la caída sea relevante. Esto importa, porque con σ = 1.5 px el AP ya colapsa a 0.044.
+- **Con ruido** la detección es casi igual de temprana, y la degradación es más gradual.
+- **Retardo:** de 3.5 a 5 ventanas. En el flujo gradual, α crece unos 0.03 por ventana, de modo que la alerta llega con α ≈ 0.15, todavía en la zona donde la métrica se mantiene.
 
 ## Política de alerta y reentrenamiento (propuesta)
 
