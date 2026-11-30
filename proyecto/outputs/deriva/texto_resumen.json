@@ -1,0 +1,16 @@
+[
+ {
+  "deriva": "texto_vocabulario",
+  "umbral": 0.3205376344086021,
+  "falsas_alarmas": 0.06,
+  "retardo_mediano": 1.0,
+  "retardo_p90": 1.0
+ },
+ {
+  "deriva": "texto_longitud",
+  "umbral": 0.3184946236559139,
+  "falsas_alarmas": 0.09,
+  "retardo_mediano": 2.0,
+  "retardo_p90": 5.0
+ }
+]

@@ -1,0 +1,32 @@
+format: jb-book
+root: book/intro
+parts:
+  - caption: Protocolo
+    chapters:
+      - file: book/00_preregistro
+      - file: book/02_metodos
+  - caption: Datos y auditoría
+    chapters:
+      - file: book/01_datos
+      - file: notebooks/01_seg_eda_audit
+      - file: notebooks/04_nlp_eda_audit
+  - caption: Resultados
+    chapters:
+      - file: book/03_resultados_seg
+      - file: book/04_resultados_nlp
+      - file: book/05_robustez
+  - caption: Despliegue y gobernanza
+    chapters:
+      - file: book/06_mlops
+      - file: reports/model_cards/cellpose_ft
+      - file: reports/model_cards/texto_lr
+      - file: reports/datasheets/sartorius
+      - file: reports/datasheets/jarvis
+  - caption: Discusión
+    chapters:
+      - file: book/07_discusion
+  - caption: Anexos
+    chapters:
+      - file: notebooks/teoria_4_8_23
+      - file: notebooks/ejercicios_4_8_1_a_17
+      - file: book/tarea3_solucion_verificada

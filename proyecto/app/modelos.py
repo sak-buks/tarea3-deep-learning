@@ -1,7 +1,7 @@
 """Carga de los modelos servidos por la API.
 
-- Texto: TF-IDF + regresión logística (mejor modelo que corre en CPU sin GPU; DistilBERT queda fuera del contenedor por
-  costo y porque sus pesos no se versionan). Artefacto: models/texto_lr.joblib + texto_lr.json (exportar_modelos.py).
+- Texto: NB-SVM, el mejor modelo ligero que corre en CPU. DistilBERT rinde más, pero queda fuera del contenedor por
+  costo y porque sus pesos no se versionan). Artefacto: models/texto.joblib + texto.json (exportar_modelos.py).
 - Imagen: Cellpose cyto2 fine-tuned (mejor modelo de segmentación, AP test 0.283), semilla 0, con el post-proceso
   elegido en validación. Artefacto: models/cellpose_cyto2_ft_s0 + cellpose.json.
 Los modelos se cargan una vez (lifespan) y exponen versión y hash del artefacto en /model_info.
@@ -25,10 +25,10 @@ def sha256(path: Path) -> str:
 class ModeloTexto:
     def __init__(self, d: Path = MODELS_DIR):
         import joblib
-        self.meta = json.loads((d / "texto_lr.json").read_text(encoding="utf-8"))
-        self.pipe = joblib.load(d / "texto_lr.joblib")
+        self.meta = json.loads((d / "texto.json").read_text(encoding="utf-8"))
+        self.pipe = joblib.load(d / "texto.joblib")
         self.clases = list(self.meta["clases"]); self.version = self.meta["version"]
-        self.hash = sha256(d / "texto_lr.joblib")
+        self.hash = sha256(d / "texto.joblib")
 
     def predict_proba(self, text: str) -> dict[str, float]:
         from tarea3.data_text import clean

@@ -1,5 +1,5 @@
 {
- "version": "lr-tfidf-1.0",
+ "version": "nbsvm-1.0",
  "clases": [
   "ACCOUNTANT",
   "ADVOCATE",
@@ -27,15 +27,15 @@
   "TEACHER"
  ],
  "hiperparametros": {
-  "C": 4.430375245218266,
+  "C": 0.7126995609048579,
   "min_df": 4,
   "ngram": 2,
-  "max_features": null
+  "max_features": 20000
  },
  "info": {
-  "modelo": "TF-IDF + regresión logística",
-  "f1_macro_test_s0": 0.6186,
-  "f1_macro_val_hpo": 0.5798,
+  "modelo": "NB-SVM (TF-IDF binario + LR con razón NB)",
+  "f1_macro_test_s0": 0.7742,
+  "f1_macro_val_hpo": 0.715,
   "datos": "outputs/nlp_dedup.parquet (train+val)"
  }
 }

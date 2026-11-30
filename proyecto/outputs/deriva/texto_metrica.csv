@@ -1,0 +1,15 @@
+dominio,deriva,alfa,metrica,valor
+texto,vocabulario,0.0,f1_macro,0.7742074013865382
+texto,vocabulario,0.1,f1_macro,0.771361154891511
+texto,vocabulario,0.2,f1_macro,0.7377462628904192
+texto,vocabulario,0.3,f1_macro,0.7254516887685317
+texto,vocabulario,0.5,f1_macro,0.6559024452632726
+texto,vocabulario,0.7,f1_macro,0.5259926149760146
+texto,vocabulario,1.0,f1_macro,0.0006666666666666666
+texto,longitud,0.0,f1_macro,0.7742074013865382
+texto,longitud,0.1,f1_macro,0.7972319702564112
+texto,longitud,0.2,f1_macro,0.7819973335389694
+texto,longitud,0.3,f1_macro,0.7725479029980393
+texto,longitud,0.5,f1_macro,0.7406753356300738
+texto,longitud,0.7,f1_macro,0.6980285829308661
+texto,longitud,1.0,f1_macro,0.27565314446500705
