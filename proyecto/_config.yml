@@ -4,7 +4,7 @@ copyright: "2026"
 execute:
   execute_notebooks: "off"    # los notebooks se entregan ya ejecutados; las cifras de los capítulos salen de outputs/
 only_build_toc_files: true
-exclude_patterns: ["outputs/**", "seg/**", "logs/**", "notebooks/_build/**"]
+exclude_patterns: [".pytest_cache/**", "outputs/**", "seg/**", "logs/**", "notebooks/_build/**"]
 parse:
   myst_enable_extensions: ["dollarmath", "amsmath", "colon_fence"]
 sphinx:

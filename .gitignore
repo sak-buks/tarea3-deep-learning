@@ -34,3 +34,5 @@ proyecto/seg/cola_estado/
 proyecto/logs/
 proyecto/outputs/nlp/*.keras
 desde_nube/
+
+proyecto/_build/
