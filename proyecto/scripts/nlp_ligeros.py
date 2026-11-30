@@ -206,7 +206,6 @@ def w2v_matrix(df_train, vocab, dim, sg, seed):
 def AtencionEnmascarada():
     """Pooling por atención aditiva simple con la máscara de padding aplicada explícitamente (la versión con
     layers.Softmax fallaba en Keras 3 porque la máscara (B, T) no se difunde a los puntajes (B, T, 1))."""
-    import keras
     from keras import layers, ops
 
     class _Atencion(layers.Layer):

@@ -27,7 +27,7 @@ from sklearn.metrics import (accuracy_score, balanced_accuracy_score, f1_score, 
 
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "src"))
 from tarea3.calib import expected_calibration_error  # noqa: E402
-from tarea3.stats import bootstrap_ci, holm_adjust, mcnemar_exact, corrected_resampled_ttest  # noqa: E402
+from tarea3.stats import holm_adjust, mcnemar_exact, corrected_resampled_ttest  # noqa: E402
 
 NLP = ROOT / "outputs" / "nlp"; OUTD = NLP / "analisis"; OUTD.mkdir(parents=True, exist_ok=True); FIG = ROOT / "book" / "figures"
 NOMBRES = {"mayoritaria": "Clase mayoritaria", "lr": "TF-IDF + LR", "nbsvm": "NB-SVM", "xgb": "TF-IDF + XGBoost",
