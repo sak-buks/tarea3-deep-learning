@@ -18,7 +18,7 @@
 - **CI** (`.github/workflows/ci.yml`):
   - Trabajo 1: ruff (errores reales: pyflakes y sintaxis), seguido de pytest (19 pruebas: RLE, métricas con casos conocidos, estadística, calibración, deriva, particiones sin fuga, determinismo con semilla, y esquema, validación y 503 de la API con modelos falsos).
   - Trabajo 2: construcción de la imagen, prueba de humo con `curl` a `/health`, `/ready` y `/predict_text`, y auditoría `pip-audit`.
-  - La imagen no se construyó localmente (no hay Docker en la máquina de experimentos); la primera construcción ocurre en CI.
+  - **Verificado en CI** (corrida 46510707291): las pruebas pasan en 32 s, y la imagen se construye y responde a la prueba de humo (`/health`, `/ready`, `/predict_text`) en 7 min. La imagen no se construyó localmente, porque la máquina de experimentos no tiene Docker.
 
 **Lo que no se hizo:** registro de modelos en MLflow o W&B, DVC, exportación a ONNX y cuantización, y pruebas de carga con Locust. El seguimiento de experimentos se hace con un `run.json` por corrida (configuración, semilla, versiones, tiempos, VRAM), un hash del artefacto en `/model_info` y particiones congeladas en CSV versionado.
 
