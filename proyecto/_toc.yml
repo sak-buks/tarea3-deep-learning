@@ -28,6 +28,9 @@ parts:
   - caption: Anexos
     chapters:
       - file: notebooks/teoria_4_8_23
+  - caption: Referencias
+    chapters:
+      - file: book/referencias
   - caption: Ejercicios 4.8.1–4.8.17
     chapters:
       - file: book/ejercicio1_lstm

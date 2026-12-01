@@ -37,8 +37,8 @@ Además, con los pesos ya entrenados se hicieron TTA diedral, robustez ante dese
 - **Datos:** `outputs/nlp_dedup.parquet` (2 478 documentos después de deduplicar), con partición estratificada.
 - **Modelos:**
   - Baselines: clase mayoritaria, TF-IDF + regresión logística y NB-SVM.
-  - TF-IDF + XGBoost y FastText supervisado.
-  - CNN-1D multiescala (k = 2, 3, 4, 5) y BiLSTM con *pooling* (último estado, máx. o atención), ambos en Keras con embeddings Word2Vec entrenados **solo con train**.
+  - TF-IDF + XGBoost y FastText supervisado [Joulin et al., 2017].
+  - CNN-1D multiescala (k = 2, 3, 4, 5) y BiLSTM con *pooling* (último estado, máx. o atención), ambos en Keras con embeddings Word2Vec [Mikolov et al., 2013] entrenados **solo con train**.
   - DistilBERT con truncamiento cabeza + cola (128 + 382 tokens), *warmup*, decaimiento lineal, precisión mixta y *temperature scaling* ajustado en validación.
 - **Entrenamiento:** HPO con Optuna (TPE, semilla 0) sobre validación y 5 semillas por modelo final. Para evaluar en test, los modelos ligeros se reentrenan con train + val (`scripts/nlp_ligeros.py`).
 
@@ -47,11 +47,11 @@ Además, con los pesos ya entrenados se hicieron TTA diedral, robustez ante dese
 - **Unidad de análisis:** imagen en segmentación (87 de test) y documento en NLP (372).
 - **Intervalos:** IC 95 % por bootstrap percentil con 10 000 remuestreos sobre las unidades (2 000 para el F1 macro, que no se vectoriza).
 - **Segmentación:**
-  - Friedman + Wilcoxon pareado con corrección de Holm.
+  - Friedman + Wilcoxon pareado [Demšar, 2006] con corrección de Holm.
   - Tamaños de efecto: d de Cohen pareado y δ de Cliff.
-  - Diagrama de diferencia crítica de Nemenyi.
+  - Diagrama de diferencia crítica de Nemenyi [Demšar, 2006].
   - Modelo mixto `AP ~ modelo + (1 | sample_id)` para descartar que las conclusiones se deban a la correlación intra-placa.
-- **NLP:** McNemar exacto sobre la predicción por consenso de semillas y t corregida de Nadeau–Bengio sobre el F1 por semilla, ambos con Holm.
+- **NLP:** McNemar exacto sobre la predicción por consenso de semillas y t corregida de Nadeau–Bengio [Nadeau y Bengio, 2003] sobre el F1 por semilla, ambos con Holm.
 - **Efecto mínimo relevante:** δ = 0.03 en ambos dominios.
 
 ## Desviaciones del pre-registro (declaradas)

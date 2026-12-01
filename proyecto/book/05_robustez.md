@@ -37,7 +37,7 @@ En el experimento de deriva, la curva de degradación por desenfoque con severid
 | | ECE (15 bins) | Brier | NLL | Exactitud de píxel |
 |---|---|---|---|---|
 | Sin calibrar | 0.020 [0.015, 0.024] | 0.0367 | 0.124 | 0.950 |
-| Temperatura ajustada en validación | 0.019 [0.015, 0.022] | 0.0360 | 0.122 | 0.950 |
+| Temperatura ajustada en validación [Guo et al., 2017] | 0.019 [0.015, 0.022] | 0.0360 | 0.122 | 0.950 |
 
 - La temperatura óptima es T ≈ 1.17 en las tres semillas: una sobreconfianza leve.
 - La calibración mejora el ECE solo marginalmente porque el modelo ya está bien calibrado a nivel de píxel. Es coherente con un entrenamiento con CE más Dice y *early stopping*.

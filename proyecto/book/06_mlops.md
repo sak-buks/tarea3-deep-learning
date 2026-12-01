@@ -74,4 +74,4 @@
 - Hardware: RTX 3060 Laptop de 6 GB y RTX 3050 de 6 GB (DistilBERT).
 - Tiempo total de GPU: ~18 h de segmentación, ~1.5 h de modelos ligeros de NLP y ~0.6 h de DistilBERT.
 
-No se midió la huella de carbono con `codecarbon`. Una estimación gruesa, con ~20 h de GPU a unos 115 W, es de ≈ 2.3 kWh.
+No se midió la huella de carbono con `codecarbon`. Una estimación gruesa, con ~20 h de GPU a unos 115 W, es de ≈ 2.3 kWh. Con el factor de emisión del Sistema Interconectado Nacional colombiano para 2024, 0.220 kg CO₂e/kWh [UPME, s. f.], equivale a ≈ 0.5 kg CO₂e.

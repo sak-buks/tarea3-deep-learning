@@ -1,11 +1,11 @@
 # Resumen
 
 Este trabajo compara, con un protocolo pre-registrado e inferencia estadística, modelos clásicos y de *deep learning* en dos dominios:
-- **Segmentación de instancias celulares** en microscopía de contraste de fase (Sartorius: 606 imágenes, 73 585 células, 3 tipos celulares).
-- **Clasificación de hojas de vida** en 24 categorías profesionales (Jarvis: 2 478 documentos tras deduplicar).
+- **Segmentación de instancias celulares** en microscopía de contraste de fase (Sartorius [Sartorius, 2021]: 606 imágenes, 73 585 células, 3 tipos celulares).
+- **Clasificación de hojas de vida** en 24 categorías profesionales (Jarvis [Bhawal, 2021]: 2 478 documentos tras deduplicar).
 
 **Segmentación.**
-- Se evaluaron 6 paradigmas: Otsu + watershed, Mask R-CNN Swin-T, Hover-Net, U-Net++ propio en Keras, Cellpose (zero-shot y fine-tuned) y SAM en tres modalidades. Los entrenables, con 3 semillas cada uno.
+- Se evaluaron 6 paradigmas: Otsu + watershed, Mask R-CNN [He et al., 2017] con *backbone* Swin-T [Liu et al., 2021], Hover-Net [Graham et al., 2019], U-Net++ [Zhou et al., 2018] propio en Keras, Cellpose [Stringer et al., 2021; Pachitariu y Stringer, 2022] (zero-shot y fine-tuned) y SAM [Kirillov et al., 2023] en tres modalidades. Los entrenables, con 3 semillas cada uno.
 - **El mejor es Cellpose fine-tuned**, con AP@[.5:.95] = 0.283 [IC 95 % 0.250, 0.319]. Es significativamente mejor que todos los demás tras la corrección de Holm, y supera en más del efecto mínimo relevante (δ = 0.03) a Mask R-CNN (0.243). Mask R-CNN, Hover-Net y U-Net++ son prácticamente equivalentes entre sí.
 - **Las métricas de píxel saturan:** el AUC es > 0.97 y no discrimina entre modelos (H2 confirmada).
 - **El ranking cambia por tipo celular** (H3 confirmada), y ningún modelo resuelve astro (AP ≤ 0.11).
@@ -13,9 +13,9 @@ Este trabajo compara, con un protocolo pre-registrado e inferencia estadística,
 - **Robustez:** todos los modelos colapsan ante un desenfoque de σ ≥ 1.5 px y ante tipos celulares no vistos (LOCO).
 
 **NLP.**
-- DistilBERT es el mejor modelo: F1 macro = 0.794 ± 0.006 en 5 semillas.
-- Un NB-SVM queda a 0.020, por debajo de δ y con una fracción del costo.
-- **H4 se refuta:** DistilBERT supera a TF-IDF + XGBoost por 0.10.
+- DistilBERT [Sanh et al., 2019] es el mejor modelo: F1 macro = 0.794 ± 0.006 en 5 semillas.
+- Un NB-SVM [Wang y Manning, 2012] queda a 0.020, por debajo de δ y con una fracción del costo.
+- **H4 se refuta:** DistilBERT supera a TF-IDF + XGBoost [Chen y Guestrin, 2016] por 0.10.
 - **H5 se refuta:** DistilBERT está *sub*confiado, no sobreconfiado.
 - **Atajo léxico:** el título del cargo encabeza la hoja de vida, y un clasificador lineal obtiene más F1 con solo las primeras 8 palabras que con el documento completo.
 - No recomendamos el uso automático del modelo para decisiones sobre personas.
