@@ -1,5 +1,6 @@
 # Resumen
-n**Autores:** Iván Berrío y Jaime Besada. Tarea 3, Deep Learning (Maestría, Universidad del Norte), 2026.
+
+**Autores:** Iván Berrío y Jaime Besada. Tarea 3, Deep Learning (Maestría, Universidad del Norte), 2026.
 
 Este trabajo compara, con un protocolo pre-registrado e inferencia estadística, modelos clásicos y de *deep learning* en dos dominios:
 - **Segmentación de instancias celulares** en microscopía de contraste de fase (Sartorius [Sartorius, 2021]: 606 imágenes, 73 585 células, 3 tipos celulares).
