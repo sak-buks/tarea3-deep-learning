@@ -28,5 +28,8 @@ parts:
   - caption: Anexos
     chapters:
       - file: notebooks/teoria_4_8_23
+  - caption: Ejercicios 4.8.1–4.8.17
+    chapters:
+      - file: book/ejercicio1_lstm
+      - file: book/ejercicio2_skipgram
       - file: notebooks/ejercicios_4_8_1_a_17
-      - file: book/tarea3_solucion_verificada
